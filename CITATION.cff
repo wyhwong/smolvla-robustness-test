@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, technical report, code, or data artifacts, please cite it using the metadata below."
+title: "Probing Visual Robustness in VLA Policies"
+version: "v1.0.0"
+date-released: "2026-11-29"
+license: MIT
+
+authors:
+  - family-names: Wong
+    given-names: Henry W. Y.
+    email: wyhwong@gatech.edu
+    affiliation: "College of Computing, Georgia Institute of Technology"
+    orcid: "https://orcid.org/0000-0002-4027-9160"
+
+preferred-citation:
+  type: report
+  title: "Probing Visual Robustness in VLA Policies"
+  authors:
+    - family-names: Wong
+      given-names: Henry W. Y.
+      orcid: "https://orcid.org/0000-0002-4027-9160"
+  year: 2026
