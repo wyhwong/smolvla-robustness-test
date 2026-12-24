@@ -1,4 +1,4 @@
-# Probing Visual Robustness in VLA Policies
+# Probing Visual Robustness in VLA Policies: A SmolVLA Study on PushT
 
 In this project, we study a SmolVLA policy finetuned on the lerobot/pusht dataset
 and evaluated in the PushT simulation environment.
