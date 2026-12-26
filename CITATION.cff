@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this repository, technical report, code, or data artifacts, please cite it using the metadata below."
-title: "Probing Visual Robustness in VLA Policies"
+title: "Probing Visual Robustness in VLA Policies: A SmolVLA Study on PushT"
 version: "v1.0.0"
 date-released: "2026-11-29"
 license: MIT
@@ -14,7 +14,7 @@ authors:
 
 preferred-citation:
   type: report
-  title: "Probing Visual Robustness in VLA Policies"
+  title: "Probing Visual Robustness in VLA Policies: A SmolVLA Study on PushT"
   authors:
     - family-names: Wong
       given-names: Henry W. Y.
